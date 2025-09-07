@@ -1,0 +1,137 @@
+<!Doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="side-inner">
+      <div class="name">ANDO · BERENICE</div>
+      <nav>
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+     
+    </div>
+  </aside>
+
+  <main class="content">
+    
+    <section id="home" class="hero">
+      <div class="hero-card">
+      <img src="image.jpg" alt="Photo de profil" class="avatar">
+        <h1>Je suis <span class="accent">Ando Bérénice</span></h1>
+        <p class="lead">Etudiante en Licence 3 de Sociologie à l’Université Félix Houphouët Boigny d’Abidjan et débutante en Développement web — HTML, CSS, JavaScript</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">Voir mes projets</a>
+          <a class="btn outline" href="CV ANDO BERENICE 1.1.pdf" download>Télécharger mon CV</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="about" class="section">
+      <h2>À propos</h2>
+      <p>Étudiante en Licence 3 de Sociologie à l'Université Félix Houphouët-Boigny d'Abidjan, j'explore les comportements humains et les dynamiques sociales. Mon parcours m'a appris à analyser des problèmes complexes et à penser de manière structurée.
+
+Parallèlement, je suis une débutante passionnée en développement web, acquérant des compétences en HTML, CSS et JavaScript. Mon objectif est de fusionner ma compréhension de la sociologie avec les outils du web pour créer des solutions numériques à la fois intuitives et centrées sur l'humain.</p>
+    </section>
+
+    
+    <section id="skills" class="section">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>HTML, CSS, JavaScript</h3>
+          <div class="bar"><span style="width:90%"></span></div>
+        </div>
+        <div class="skill">
+          <h3>Analyse critique</h3>
+          <div class="bar"><span style="width:85%"></span></div>
+        </div>
+        <div class="skill">
+          <h3>Recherche et collecte de données</h3>
+          <div class="bar"><span style="width:75%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="section">
+      <h2>Projets HTML</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <h3>Projet 1</h3>
+      <a class="btn small" href="projets/projet1/index.html" target="_blank">Voir le site</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Projet 2</h3>
+      <a class="btn small" href="projets/projet2/index.html" target="_blank">Voir le site</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Projet 3</h3>
+        <a class="btn small" href="projets/projet3/index.html" target="_blank">Voir le site</a>
+
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="hobbies" class="section">
+      <h2>Hobbies / Activités sportives</h2>
+      <ul>
+        <li>Basketball</li>
+        <li>Jeux Vidéos</li>
+        <li>Lecture</li>
+      </ul>
+    </section>
+
+    
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <form action="mailto:bereniceando05@gmail.com" method="post" enctype="text/plain">
+    <label>
+      Nom complet
+      <input type="text" name="name" required>
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" required>
+    </label>
+    <label>
+      Message
+      <textarea name="message" rows="6" required></textarea>
+    </label>
+    <button class="btn primary" type="submit">Envoyer</button>
+  </form>
+  
+   <p id="confirmationMessage" style="display:none; color:green; font-weight:bold; margin-top:1rem;">
+    ✅ Merci pour votre message !
+  </p>
+</section>
+
+  </main>
+
+  
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Fermer">✕</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
